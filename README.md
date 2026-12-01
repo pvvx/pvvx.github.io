@@ -68,6 +68,7 @@
 | 60 | 0x023C | [ZG-204ZS / ZG-204ZM](https://github.com/pvvx/ZigbeeTLc/pull/308) | [ZigBee](https://github.com/pvvx/ZigbeeTLc) | 'Sonoff', 'ZG-204ZS-z' |
 | 61 | 0x023D | [KCTW1Z](https://github.com/pvvx/ZigbeeTLc/pull/310) Moes ZSS-KB-TH | [ZigBee](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'KCTW1Z-z' |
 | 62 | 0x023E | [MJWSD07MMC](https://pvvx.github.io/MJWSD07MMC) | [BLE](https://github.com/pvvx/ATC_MiThermometer) | BLE |
+| 63 | 0x023F | [TS0202_TZ3000_6ygjfyll](https://pvvx.github.io/TS0202_TZ3000_6ygjfyll) | [ZigBee](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'TS202PIR3-z' |
 
 ### All [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc):
 

@@ -22,7 +22,7 @@ TS0001_TZ3000_fdxihpp7 - Tuya ZigBee "Mini Smart Switch"
 DS01_zbeacon - Tuya ZigBee Door Window Sensor TS0003 _TZ3000_gohcgzj7
 TS0201_TZ3000 - Tuya ZigBee Thermo-Hygrometer
 TS0201_TZ3000_TH03 - Tuya ZigBee TH03 LCD Thermo-Hygrometer
-TS0202_TZ3000 - Tuya ZigBee ZP01 IR-Motion sensor
+TS0202_TZ3000 - Tuya ZigBee ZP01 PIR-Motion sensor
 TS0207_TZ3000 - Tuya ZigBee "Wireless Water Detector"
 TS0601_TZE200_zth01 - Tuya ZigBee ZTH01 Thermo-Hygrometer
 TS0601_TZE200_zth02 - Tuya ZigBee ZTH02 Thermo-Hygrometer
@@ -81,3 +81,4 @@ TS0201_TZ3000_dnpd6ayp - Tuya Zigbee "Temp & Humidity Sensor" Wing TS0201
 ZG-223Z - HOBEIAN Zigbee, "Raindrop Detection Senser" + Lx, ZG223Z, CR123A
 MJWSD07MMC - Xiaomi Bloetooth Temp & Humidity & CO2 BLE Sensor
 ECB02C - Bluetooth 5.2 Serial Port Module, AT command.
+TS0202_TZ3000_6ygjfyll - Tuya ZigBee PIR-Motion sensor
