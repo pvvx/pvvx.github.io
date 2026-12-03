@@ -69,7 +69,7 @@
 | 61 | 0x023D | [KCTW1Z](https://github.com/pvvx/ZigbeeTLc/pull/310) Moes ZSS-KB-TH | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'KCTW1Z-z' |
 | 62 | 0x023E | [MJWSD07MMC](https://pvvx.github.io/MJWSD07MMC) | [BLE](https://github.com/pvvx/ATC_MiThermometer) | BLE |
 | 63 | 0x023F | [TS0202_TZ3000_6ygjfyll](https://pvvx.github.io/TS0202_TZ3000_6ygjfyll) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'TS202PIR3-z' |
-| 64 | 0x0240 | [ZG-204ZL](https://pvvx.github.io/ZG-204ZL-3.0) HOBEIAN ZG-204Z (PIR only) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'HOBEIAN', 'ZG-204Z-z' |
+| 64 | 0x0240 | [ZG-204Z](https://pvvx.github.io/ZG-204ZL-3.0) HOBEIAN ZG-204Z (PIR only) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'HOBEIAN', 'ZG-204Z-z' |
 | 70 | 0x0246 | [HOBEIAN ZG-205Z/A](https://github.com/nielstron/zg205z-firmware) TS0225 _TZE200_crq3r3la  | [ZigBee](https://github.com/nielstron/zg205z-firmware) (Version by [nielstron](https://github.com/nielstron))| 'HOBEIAN', 'ZG-205Z-c' |
 
 ### All [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc):
