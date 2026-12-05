@@ -46,7 +46,7 @@
 | 38 | 0x0226 | [ZY-ZTH02Pro](https://pvvx.github.io/ZY-ZTH02Pro), [ZY-ZTH03Pro](https://pvvx.github.io/TS0201_TZ3000_v1w2k9dd) TS0201_TZ3000_v1w2k9dd LCD | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'ZY-ZTH01-z' |
 | 39 | 0x0227 | [ZG-227Z](https://pvvx.github.io/ZG-227Z) TS0601_TZE200_a8sdabtg | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'ZG-227Z-z' |
 | 40 | 0x0228 | [TS0202_PIR1](https://pvvx.github.io/TS0202_TZ3000) TS0202_TZ3000_lf56vpxj | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'TS202PIR1-z' |
-| 41 | 0x0229 | TS0202_PIR2 TS0202_TZ3040_bb6xaihh | develop | - |
+| 41 | 0x0229 | TS0202_PIR2 TS0202_TZ3040_bb6xaihh | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | - |
 | 42 | 0x022A | [HDP16](https://pvvx.github.io/HDP16) MiLi MiTag HD-P16 | [BLE](https://github.com/pvvx/THB2) | - |
 | 43 | 0x022B | [TN-6ATAG3-V01](https://pvvx.github.io/TN-6ATAG3-V01) - Smart finder, "Apple Find My", PCB mark: TN-6ATAG3-V01 | [BLE](https://github.com/pvvx/THB2) | - |
 | 44 | 0x022C | [ZG-303Z](https://pvvx.github.io/ZG-303Z) - HOBEIAN ZG-303Z Tuya ZigBee Soil moisture sensor | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Sonoff', 'ZG-303Z-z' |
