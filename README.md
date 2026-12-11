@@ -64,7 +64,7 @@
 | 56 | 0x0238 | [ZG-204ZV2-TH](https://pvvx.github.io/ZG-204ZV) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Sonoff', 'ZG-204ZV2-TH-z' |
 | 57 | 0x0239 | [ZG-204ZV2](https://pvvx.github.io/ZG-204ZV) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Sonoff', 'ZG-204ZV2-z' |
 | 58 | 0x023A | [ZBEACON-TH01-v2](https://pvvx.github.io/Zbeacon-TH01-v2.0) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'ZBeacon', 'TH01-2-z' |
-| 59 | 0x023B | [TH03_ZBPS1.0](https://github.com/pvvx/ATC_MiThermometer/discussions/791) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'ZBeacon', 'TH03-ZBPS-z' |
+| 59 | 0x023B | [TH03_ZBPS1.0](https://github.com/pvvx/ATC_MiThermometer/discussions/791) | (https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'ZBeacon', 'TH03-ZBPS-z' |
 | 60 | 0x023C | [ZG-204ZS / ZG-204ZM](https://github.com/pvvx/ZigbeeTLc/pull/308) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Sonoff', 'ZG-204ZS-z' |
 | 61 | 0x023D | [KCTW1Z](https://github.com/pvvx/ZigbeeTLc/pull/310) Moes ZSS-KB-TH | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'KCTW1Z-z' |
 | 62 | 0x023E | [MJWSD07MMC](https://pvvx.github.io/MJWSD07MMC) | [BLE](https://github.com/pvvx/ATC_MiThermometer) | BLE |
