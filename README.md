@@ -22,7 +22,7 @@
 | 14 | =0x020A  | LYWSD03MMC-B1.6(2025)    | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Xiaomi', 'LYWSD03MMC-z' |
 | 15 |  |  | reserved for [BLE](https://github.com/pvvx/ATC_MiThermometer) | - |
 | 16 | 0x0210 | TB03F | [BLE](https://github.com/pvvx/ATC_MiThermometer) (DIY TB-03F-Kit) | - |
-| 17 | 0x0211 | TS0201 [TS0201_TZ3000](https://pvvx.github.io/TS0201_TZ3000)  | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'TS0201-z' |
+| 17 | 0x0211 | [TS0201](https://pvvx.github.io/TS0201_TZ3000) _TZ3000_xr3htd96, _TZ3000_qsefbina | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'TS0201-z' |
 | 18 | 0x0212 | TNKS  | [BLE](https://github.com/pvvx/ATC_MiThermometer) Water tank controller | - |
 | 19 | 0x0213 | [THB2](https://pvvx.github.io/THB2) | [BLE](https://github.com/pvvx/THB2) | - |
 | 20 | 0x0214 | [BTH01](https://pvvx.github.io/BTH01) | [BLE](https://github.com/pvvx/THB2) | - |
@@ -33,12 +33,12 @@
 | 25 | 0x0219 | [TH05F](https://pvvx.github.io/TH05F) | [BLE](https://github.com/pvvx/THB2) | - |
 | 26 | 0x021A | [THB3](https://pvvx.github.io/THB3) | [BLE](https://github.com/pvvx/THB2) | - |
 | 27 | 0x021B | [ZTH01(TS0601_TZE200)](https://pvvx.github.io/TS0601_TZE200_zth01) | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'ZTH01-z' |
-| 28 | 0x021C | [ZTH02(TS0601_TZE200)](https://pvvx.github.io/TS0601_TZE200_zth02) | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'ZTH02-z' |
+| 28 | 0x021C | [ZTH02(TS0601)](https://pvvx.github.io/TS0601_TZE200_zth02) _TZE200_9yapgbuv | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'ZTH02-z' |
 | 29 | 0x021D | PLM1 [PLANT-MON](https://pvvx.github.io/PLANT-MON) | [BLE](https://github.com/pvvx/ATC_MiThermometer) | - |
-| 30 | 0x021E | [TH03(TS0201_TZ3000)](https://pvvx.github.io/TS0201_TZ3000_TH03) | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Sonoff', 'TH03-z' |
-| 31 | 0x021F | [LKTMZL02(TS0201_TZ3210)](https://pvvx.github.io/LKTMZL02) | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'LKTMZL02-z' |
+| 30 | 0x021E | [TH03](https://pvvx.github.io/TS0201_TZ3000_TH03) TS0201 _TZ3000_gohcgzj7, _TZ3000_bguser20 | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Sonoff', 'TH03-z' |
+| 31 | 0x021F | [LKTMZL02](https://pvvx.github.io/LKTMZL02) TS0201 _TZ3210_ncw88jfq | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'LKTMZL02-z' |
 | 32 | 0x0220 | [KEY2(iSearching)](https://pvvx.github.io/iSearching) | [BLE](https://github.com/pvvx/THB2) | - |
-| 33 | 0x0221 | [ZTH05(TS0601_TZE204)](https://pvvx.github.io/TS0601_TZE204) | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'TH05-z' |
+| 33 | 0x0221 | [ZTH05](https://pvvx.github.io/TS0601_TZE204) TS0601 TZE204_upagmta9 | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'TH05-z' |
 | 34 | 0x0222 | [TH04](https://pvvx.github.io/TH04) | [BLE](https://github.com/pvvx/THB2) | - |
 | 35 | 0x0223 | [CB3S](https://pvvx.github.io/TS0041_TZ3000_fa9mlvja) TS0041_TZ3000_fa9mlvja | [In developing...](https://t.me/pvvx_new_ble_zigbee_devices) | 'Tuya', 'CB3S-z' |
 | 36 | 0x0224 | [HS09](https://pvvx.github.io/TS0201_TZ3000_1twfmkcc) TS0201_TZ3000_1twfmkcc | [In developing...](https://t.me/pvvx_new_ble_zigbee_devices) | - |
@@ -46,29 +46,29 @@
 | 38 | 0x0226 | [ZY-ZTH02Pro](https://pvvx.github.io/ZY-ZTH02Pro), [ZY-ZTH03Pro](https://pvvx.github.io/TS0201_TZ3000_v1w2k9dd) TS0201_TZ3000_v1w2k9dd LCD | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'ZY-ZTH01-z' |
 | 39 | 0x0227 | [ZG-227Z](https://pvvx.github.io/ZG-227Z) TS0601_TZE200_a8sdabtg | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'ZG-227Z-z' |
 | 40 | 0x0228 | [TS0202_PIR1](https://pvvx.github.io/TS0202_TZ3000) TS0202_TZ3000_lf56vpxj | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'TS202PIR1-z' |
-| 41 | 0x0229 | TS0202_PIR2 TS0202_TZ3040_bb6xaihh | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | - |
+| 41 | 0x0229 | TS0202_PIR2 TS0202 _TZ3040_bb6xaihh | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | - |
 | 42 | 0x022A | [HDP16](https://pvvx.github.io/HDP16) MiLi MiTag HD-P16 | [BLE](https://github.com/pvvx/THB2) | - |
 | 43 | 0x022B | [TN-6ATAG3-V01](https://pvvx.github.io/TN-6ATAG3-V01) - Smart finder, "Apple Find My", PCB mark: TN-6ATAG3-V01 | [BLE](https://github.com/pvvx/THB2) | - |
 | 44 | 0x022C | [ZG-303Z](https://pvvx.github.io/ZG-303Z) - HOBEIAN ZG-303Z Tuya ZigBee Soil moisture sensor | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Sonoff', 'ZG-303Z-z' |
 | 45 | 0x022D | [ZBEACON-TH01](https://pvvx.github.io/Zbeacon-TH01) | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'ZBeacon', 'TH01-z' |
 | 46 | 0x022E | [ZBEACON-MC](https://pvvx.github.io/Zbeacon-MC) | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'ZBeacon', 'MC-z' |
 | 47 | 0x022F | [ZBEACON-TH01-v2.0](https://pvvx.github.io/Zbeacon-TH01-v2.0) | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'ZBeacon', 'TH01-2-z' |
-| 48 | 0x0230 | [TY0201](https://pvvx.github.io/TY0201_TZ3000_bjawzodf) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'TY0201-z' |
+| 48 | 0x0230 | [TY0201](https://pvvx.github.io/TY0201_TZ3000_bjawzodf) _TZ3000_bjawzodf | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'TY0201-z' |
 | 49 | 0x0231 | [LYWSD02MMC](https://pvvx.github.io/LYWSD02MMC) | [BLE](https://github.com/pvvx/ATC_MiThermometer) | 'Xiaomi', 'LYWSD02MMC' |
 | 50 | 0x0232 | [ZG-204ZL](https://pvvx.github.io/ZG-204ZL-3.0) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Sonoff', 'ZG-204ZL-z' |
 | 51 | 0x0233 | [ZG-204ZV](https://pvvx.github.io/ZG-204ZV) | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Sonoff', 'ZG-204ZV-z' |
-| 52 | 0x0234 | [TS0201_TZ3000_dnpd6ayp](https://pvvx.github.io/TS0201_TZ3000_dnpd6ayp) | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Wing', 'TS0201-z' |
+| 52 | 0x0234 | [TS0201 _TZ3000_dnpd6ayp](https://pvvx.github.io/TS0201_TZ3000_dnpd6ayp) | [BLE](https://github.com/pvvx/ATC_MiThermometer) & [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Wing', 'TS0201-z' |
 | 53 | 0x0235 | [ZG-223Z](https://pvvx.github.io/ZG-223Z) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'HOBEIAN', 'ZG223Z-z' |
 | 54 | 0x0236 | DIY-SCD41 | [BLE](https://github.com/pvvx/ATC_MiThermometer) | 'DIY', 'DIY-SCD41-z' |
 | 55 | 0x0237 | [ZG-204ZV1](https://pvvx.github.io/ZG-204ZV) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Sonoff', 'ZG-204ZV1-z' |
 | 56 | 0x0238 | [ZG-204ZV2-TH](https://pvvx.github.io/ZG-204ZV) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Sonoff', 'ZG-204ZV2-TH-z' |
 | 57 | 0x0239 | [ZG-204ZV2](https://pvvx.github.io/ZG-204ZV) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Sonoff', 'ZG-204ZV2-z' |
-| 58 | 0x023A | ZBEACON-TH01-v2 | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'ZBeacon', 'TH01-2-z' |
-| 59 | 0x023B | TH03_ZBPS1.0 | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'ZBeacon', 'TH03-ZBPS-z' |
+| 58 | 0x023A | [ZBEACON-TH01-v2](https://pvvx.github.io/Zbeacon-TH01-v2.0) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'ZBeacon', 'TH01-2-z' |
+| 59 | 0x023B | [TH03_ZBPS1.0](https://github.com/pvvx/ATC_MiThermometer/discussions/791) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'ZBeacon', 'TH03-ZBPS-z' |
 | 60 | 0x023C | [ZG-204ZS / ZG-204ZM](https://github.com/pvvx/ZigbeeTLc/pull/308) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Sonoff', 'ZG-204ZS-z' |
 | 61 | 0x023D | [KCTW1Z](https://github.com/pvvx/ZigbeeTLc/pull/310) Moes ZSS-KB-TH | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'KCTW1Z-z' |
 | 62 | 0x023E | [MJWSD07MMC](https://pvvx.github.io/MJWSD07MMC) | [BLE](https://github.com/pvvx/ATC_MiThermometer) | BLE |
-| 63 | 0x023F | [TS0202_TZ3000_6ygjfyll](https://pvvx.github.io/TS0202_TZ3000_6ygjfyll) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'TS202PIR3-z' |
+| 63 | 0x023F | [TS0202 _TZ3000_6ygjfyll](https://pvvx.github.io/TS0202_TZ3000_6ygjfyll) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'Tuya', 'TS202PIR3-z' |
 | 64 | 0x0240 | [ZG-204Z](https://pvvx.github.io/ZG-204ZL-3.0) HOBEIAN ZG-204Z (PIR only) | [ZigBeeTLc](https://github.com/pvvx/ZigbeeTLc) | 'HOBEIAN', 'ZG-204Z-z' |
 | - | | Temporarily reserved | | |
 | 70 | 0x0246 | [HOBEIAN ZG-205Z/A](https://github.com/nielstron/zg205z-firmware) TS0225 _TZE200_crq3r3la  | [ZigBee](https://github.com/nielstron/zg205z-firmware) (Version by [nielstron](https://github.com/nielstron))| 'HOBEIAN', 'ZG-205Z-c' |
