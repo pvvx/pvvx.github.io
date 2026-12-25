@@ -33,7 +33,8 @@ var fwname = '';
 var hwver_id = null;
 //Connection values
 var state = 0,
-	connectTrys = 0;
+	connectTrys = 0,
+	miAuthTimer = null;
 // Android Chrome allows only one GATT operation at a time; serialize all characteristic/descriptor operations.
 (function() {
 	if (typeof BluetoothRemoteGATTCharacteristic === 'undefined' || window.__gattQueue) return;
@@ -155,6 +156,7 @@ function disconnect() {
 }
 
 function onDisconnected() {
+	stopMiAuthTimer();
 	addLog('Disconnected.');
 	$("MAC").innerHTML = '';
 	$("ldfile").hidden = true;
@@ -2000,42 +2002,52 @@ function miAuthorization() {
 				enc_10.addEventListener('characteristicvaluechanged', event => {
 					var value = bytesToHex(event.target.value.buffer);
 					addClog("Enc_10: " + value);
+					if (miAuthTimer !== null) startMiAuthTimer();
 					if (value == "11000000") { // REG_SUCCESS
 						setStatus("Registration successful");
 						addLog("Registration successful");
 						sendLogin();
 					} else if (value == "12000000") { // REG_FAILED
+						stopMiAuthTimer();
 						addLog("Registration failed!");
 						setStatus("Registration failed!");
 					} else if (value == "13000000") { // REG_VERIFY_SUCC
 						addLog("Registration verify successful");
 						setStatus("Registration verify successful");
 					} else if (value == "14000000") { // REG_VERIFY_FAIL
+						stopMiAuthTimer();
 						addLog("Registration verify failed!");
 						setStatus("Registration verify failed!");
 					} else if (value == "21000000") { // LOG_SUCCESS
+						stopMiAuthTimer();
 						is_logged_in = true;
 						addLog("Login successful");
 						setStatus("Login successful");
 						menuUpgrade();
 					} else if (value == "22000000") { // LOG_INVALID_LTMK
+						stopMiAuthTimer();
 						addLog("Login invalid LMTK!");
 						setStatus("Login invalid LMTK!");
 					} else if (value == "23000000") { // LOG_FAILED
+						stopMiAuthTimer();
 						addLog("Login Failed!");
 						setStatus("Login Failed!");
 					} else	if (value == "e0000000") { // ERR_NOT_REGISTERED
+						stopMiAuthTimer();
 						addLog("Not registered!");
 						setStatus("Not registered!");
 					} else	if (value == "e1000000") { // ERR_REGISTERED
+						stopMiAuthTimer();
 						addLog("Error Registered!");
 						setStatus("Error Registered!");
 					} else	if (value == "e2000000") { // ERR_REPEAT_LOGIN
+						stopMiAuthTimer();
 						is_logged_in = true;
 						addLog("Repeat login!");
 						setStatus("Repeat login!");
 						menuUpgrade();
 					} else	if (value == "e3000000") { // ERR_INVALID_OOB
+						stopMiAuthTimer();
 						addLog("Error: Invalid OOB!");
 						setStatus("Invalid OOB!");
 					}
@@ -2045,6 +2057,7 @@ function miAuthorization() {
 					enc_19.addEventListener('characteristicvaluechanged', event => {
 						var value = bytesToHex(event.target.value.buffer);
 						addClog("Enc_19: " + value);
+						if (miAuthTimer !== null) startMiAuthTimer();
 						if (value.substring(0, 6) == "000004") {
 							if (value.substring(6, 8) == "00") {
 								mainCharSend("00000500" + value.substring(8), enc_19).then(function(character) {
@@ -2240,12 +2253,26 @@ function miAuthorization() {
 		}).catch(handleError);
 }
 function startRegister() {
+	addLog("Device answered; starting registration...");
 	mainCharSend("15000000", enc_10).then(function(character) {
 		mode_activation = 1;
 		state = 1;
 		doGenerate();
 		mainCharSend("000000030400", enc_19);
 	}).catch(function(err) { updateFail(err);});
+}
+function stopMiAuthTimer() {
+	if (miAuthTimer !== null) {
+		clearTimeout(miAuthTimer);
+		miAuthTimer = null;
+	}
+}
+function startMiAuthTimer() {
+	stopMiAuthTimer();
+	miAuthTimer = setTimeout(function() {
+		miAuthTimer = null;
+		updateFail("Activation timed out (no response for 20s). Before Do Activation reset bindings with the buttons: hold both buttons until the screen blinks, tap top, then bottom (Bluetooth icon flashing), keep phones and other apps disconnected, then connect and press Do Activation again.");
+	}, 20000);
 }
 function sendRegister() {
 	if (miConnected == false) {
@@ -2256,7 +2283,8 @@ function sendRegister() {
 	state = 0;
 	mode_activation = 1;
 	doGenerate();
-	mainCharSend("a2000000", enc_10);
+	startMiAuthTimer();
+	mainCharSend("a2000000", enc_10).catch(function(err) { updateFail(err); });
 }
 function sendLogin() {
 	addLog("Send Login, please wait...");
@@ -2531,6 +2559,7 @@ function setStatus(status) {
 }
 
 function updateFail(err) {
+	stopMiAuthTimer();
 	addLog("Update error: " + err);
 	setStatus("Update error: " + err);
 }
